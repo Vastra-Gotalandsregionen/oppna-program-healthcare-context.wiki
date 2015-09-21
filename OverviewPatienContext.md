@@ -32,7 +32,7 @@ The patient-context keeps track of a rather frugal set of data. The current acti
 ## Patient identifier types 
 When a search are entered in the search window the text are matched against a predefined list of patient identifier types:
  * Person Number
- * Reserv Number (S?S, SU, NU)
+ * Reserv Number (S‰S, SU, NU)
  * Samordnings Number
  * ...
 
@@ -68,7 +68,7 @@ The patient-context also represents a sweet spot for integrations.
 
 I.e. if we want to log who has accessed information on what patient in which healthcare application - the patient-context is an obvious place. This can be accomplished  with either an independent Logging listener-portlet or as an full-blown integrated in the patient-context.
 
-Another obvious integration could be context synchronisation with desktop systems like Journal3, and when it is in place NP?.
+Another obvious integration could be context synchronisation with desktop systems like Journal3, and when it is in place NP÷.
 
 If the patient-context is used to synchronise everything inside the portal, there will only need to be *one* integration made, not one integration per healthcare application in the portal.
 
